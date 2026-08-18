@@ -1,0 +1,8 @@
+include/db_config.local.php
+uploaded/*
+!uploaded/.htaccess
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

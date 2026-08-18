@@ -1,0 +1,11 @@
+<?php
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_NAME', 'course_applications');
+define('MAIL_FROM', 'noreply@example.com');
+define('MAIL_ADMIN', 'admin@example.com');
+
+// Empty string if the app is at http://localhost:8080/
+// Example: '/course' if served as http://localhost/course/
+define('SITE_BASE', '');
